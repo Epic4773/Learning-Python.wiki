@@ -1,3 +1,3 @@
-## Welcome to the Learning-Python wiki!
-<br>
-_Ok bye_
+_Read the About on the Code Page._
+
+> Thanks for stopping by!
